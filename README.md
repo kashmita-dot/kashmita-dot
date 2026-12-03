@@ -68,12 +68,7 @@ Dark emerald, noir, minimal. If it looks like midnight, I'm probably into it.
 |---|---|---|---|
 | 🌙 **Portfolio Website** | Personal portfolio with a dark noir aesthetic, deployed on GitHub Pages | <img src="https://img.shields.io/badge/HTML-1A1A22?style=flat-square&logo=html5&logoColor=FF9EC4" /> <img src="https://img.shields.io/badge/CSS-1A1A22?style=flat-square&logo=css3&logoColor=FF9EC4" /> <img src="https://img.shields.io/badge/JS-1A1A22?style=flat-square&logo=javascript&logoColor=FF9EC4" /> | [Live]( https://kashmita-dot.github.io/kashie-verse/) · [Code](https://github.com/kashmita-dot/kashie-verse) |
 | 🛒 **Amazon Clone** | Responsive e-commerce front-end: flexbox/grid layout, DOM manipulation, mobile-friendly design | <img src="https://img.shields.io/badge/HTML-1A1A22?style=flat-square&logo=html5&logoColor=FF9EC4" /> <img src="https://img.shields.io/badge/CSS-1A1A22?style=flat-square&logo=css3&logoColor=FF9EC4" /> <img src="https://img.shields.io/badge/JS-1A1A22?style=flat-square&logo=javascript&logoColor=FF9EC4" /> | [Code](https://github.com/kashmita-dot/amazon-clone) |
-| 🎌 **Anime Data Analyzer** | Cleans and explores an anime dataset with pandas to pull out insights | <img src="https://img.shields.io/badge/Python-1A1A22?style=flat-square&logo=python&logoColor=FF9EC4" /> <img src="https://img.shields.io/badge/pandas-1A1A22?style=flat-square&logo=pandas&logoColor=FF9EC4" /> | [Code](https://github.com/kashmita-dot/anime-data-analyzer) |
-
-<!--
-Add more rows in the same format, for example:
-| 💸 **Income Tracker** | one line about what it does | badges | [Code](link) |
--->
+| ⌨️ **Typing Speed Test** | Typing speed test that measures your WPM and accuracy in real time | <img src="https://img.shields.io/badge/HTML-1A1A22?style=flat-square&logo=html5&logoColor=FF9EC4" /> <img src="https://img.shields.io/badge/CSS-1A1A22?style=flat-square&logo=css3&logoColor=FF9EC4" /> <img src="https://img.shields.io/badge/JS-1A1A22?style=flat-square&logo=javascript&logoColor=FF9EC4" /> | [Live](https://kashmita-dot.github.io/typing-speed-test/) · [Code](https://github.com/kashmita-dot/typing-speed-test) |
 
 ## 🧭 LEARNING JOURNEY
 
